@@ -2,6 +2,10 @@
 
 ¡Bienvenidos al resumen de nuestra intensa sesión de hoy! Hemos viajado desde las profundidades de las bases de datos y la optimización de memoria, pasando por cómo se comunican los programas (y los humanos), hasta cómo salvar nuestro código con Git cuando nos equivocamos de repositorio.
 
+<p align="center">
+  <img src="info_clase_martes3.jpeg" alt="Pizarra visual de la clase: La locura del primer JOIN, APIs y Git" width="800" style="border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" />
+</p>
+
 ---
 
 ## 🎬 Bloque 1: Bases de Datos — De los Grafos al temido `JOIN`
