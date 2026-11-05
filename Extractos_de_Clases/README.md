@@ -8,6 +8,9 @@ Espacio centralizado con las notas, pizarras visuales, laboratorios SQL y resúm
 
 ### 1. [Clase Martes 3 de Noviembre: El Viaje del Dato (Bases de Datos, APIs y Git)](./Clase_Martes_3_Noviembre/extracto_clase_martes_3_noviembre.md)
 - **Infografía integrada:** [Pizarra visual de la clase (`info_clase_martes3.jpeg`)](./Clase_Martes_3_Noviembre/info_clase_martes3.jpeg)
+- **Monográfico de Asincronía (20 láminas + Código):** [Manual Maestro: APIs, Asincronía, Promises, Event Loop y Lenguajes (`asyncronia_reflexiones/`)](./Clase_Martes_3_Noviembre/asyncronia_reflexiones/Manual_Asincronia_Promises_EventLoop_y_Lenguajes.md)
+- **Monográfico de Bajo Nivel (15 láminas + Mónadas y VMs):** [Manual de Bajo Nivel: Futuros, Promesas, Mónadas y Concurrencia en las Máquinas Virtuales (`futuros_y_promesas_bajo_nivel/`)](./Clase_Martes_3_Noviembre/asyncronia_reflexiones/futuros_y_promesas_bajo_nivel/Manual_Monadas_Futuros_VMs_y_Concurrencia_Bajo_Nivel.md)
+- **Monográfico de Kernel y 4 Núcleos (5 láminas + GIL, JVM y Node.js):** [Guía Maestra: El Kernel, los 4 Núcleos y el Dilema de las VMs (`kernel_y_concurrencia/`)](./Clase_Martes_3_Noviembre/asyncronia_reflexiones/kernel_y_concurrencia/Manual_Kernel_GIL_JVM_Node_y_PVM.md)
 - **Temas tratados:**
   - **Bases de datos de Grafos (Neo4j / Cypher) vs Relacionales (MySQL):** El caso Leonardo DiCaprio.
   - **Relaciones Muchos a Muchos ($N:M$):** Descomposición en dos relaciones $1:N$ con tabla intermedia y PK compuesta.

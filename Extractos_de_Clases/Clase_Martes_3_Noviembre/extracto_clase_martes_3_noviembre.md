@@ -145,6 +145,12 @@ Una **API** (*Application Programming Interface*) es el **camarero** de un resta
 *   **En el código (APIs):** Necesitamos la **asincronía**. Si llamamos a una API para pedir las películas de DiCaprio y el servidor tarda 3 segundos, no podemos congelar el navegador del usuario; debe ser asíncrono por eficiencia.
 *   **En la vida real:** Nos hemos vuelto demasiado "asíncronos" (contestamos mensajes mientras hacemos otras tres cosas). Sin embargo, **la sincronía humana es sanadora**. Cuando hablas con alguien cara a cara y te mira a los ojos, ese canal síncrono te "bloquea" para que no puedas ponerte a mirar el móvil o hacer otra tarea. Te obliga a estar en el aquí y el ahora, generando un efecto de presencia plena (*mindfulness*) que ninguna tecnología asíncrona puede sustituir.
 
+> [!TIP]
+> **📘 Monográficos Extendidos de Asincronía, Mónadas y Máquinas Virtuales:**
+> 1. 👉 [**Manual Maestro (20 Infografías): APIs, Asincronía, Promises, Event Loop y Presencia Humana**](./asyncronia_reflexiones/Manual_Asincronia_Promises_EventLoop_y_Lenguajes.md) *(El caso de la API del Clima en JS desde Callbacks hasta `async/await`, Event Loop y comparativa en 7 lenguajes).*
+> 2. 👉 [**Manual de Bajo Nivel (15 Infografías): Futuros, Promesas, Mónadas y Concurrencia en las VMs (Scala, JS, Python, JVM, Go, Ruby, C)**](./asyncronia_reflexiones/futuros_y_promesas_bajo_nivel/Manual_Monadas_Futuros_VMs_y_Concurrencia_Bajo_Nivel.md) *(Separación `Future`/`Promise`, `map`/`flatMap`, desmitificación de las Mónadas, cómo ejecutan la concurrencia las Máquinas Virtuales sobre el hardware y Condiciones de Carrera).*
+> 3. 👉 [**Guía Maestra (5 Infografías): El Kernel, los 4 Núcleos y el Dilema de las VMs — GIL (PVM), JVM y Node.js (V8)**](./asyncronia_reflexiones/kernel_y_concurrencia/Manual_Kernel_GIL_JVM_Node_y_PVM.md) *(Diccionario de siglas, por qué se diseñó el GIL en Python, por qué JS usa 1 solo hilo con Event Loop frente a los Workers, intérpretes vs JIT y ventajas e inconvenientes de cada arquitectura).*
+
 ---
 
 ## 🎒 Bloque 3: Supervivencia en Git y Filosofías de Trabajo
