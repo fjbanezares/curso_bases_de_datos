@@ -3,6 +3,12 @@
 > **Objetivo de la Práctica:**  
 > Construir un flujo de ingeniería de datos y ciencia de datos de extremo a extremo: diseñar un modelo relacional de viviendas en **PostgreSQL**, consolidar los datos mediante un **SQL JOIN** multi-tabla, ingerirlos en **Python con Pandas**, aplicar técnicas profesionales de preprocesamiento (*Dummies*, *StandardScaler*, división *Train/Test*) y entrenar, evaluar y comparar **11 algoritmos fundamentales de Machine Learning** (10 de Regresión y 1 de Clasificación) detallando sus pros, contras y fundamentos matemáticos intuitivos.
 
+> [!TIP]
+> **🎨 Nuevos Manuales Visuales Ilustrados (`Materiales Didacticos/`):**
+> Para acompañar esta práctica cuentas con dos guías visuales explicadas lámina por lámina:
+> 1. 🏠 **[Guía Visual Maestra (20 Estaciones): De PostgreSQL (Supabase) a los 11 Modelos de Machine Learning](./Materiales%20Didacticos/Infografia_Practicas_ML/Manual_Visual_De_PostgreSQL_a_Machine_Learning.md)** *(Recorrido visual por las 3 tablas, `SQL JOIN`, la lupa de Pandas, Dummies, `OLS`, `Ridge`, `Lasso`, `ElasticNet`, `KNN`, `Árbol`, `Random Forest`, `GBM`, `AdaBoost`, `SVR`, `Regresión Logística`, métricas y auditoría de scripts).*
+> 2. ☁️ **[Guía Visual de Taller (8 Estaciones): De Google Colab a PostgreSQL, Imputación, Dummies y Normalización](./Materiales%20Didacticos/despliegue_con_colab/Manual_Colab_Supabase_Imputacion_Dummies_y_Normalizacion.md)** *(Conexión segura desde Colab a Supabase con Secrets y Psycopg 3, árbol de decisión de nulos, las 4 estrategias de `SimpleImputer`, `OneHotEncoder` ante barrios nuevos, `StandardScaler` vs `MinMaxScaler` vs `RobustScaler`, y `ColumnTransformer` + `Pipeline` sin fuga de datos).*
+
 ---
 
 ## 🗺️ 1. El Puente entre Dos Mundos: Relacional vs Matricial
