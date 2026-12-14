@@ -8,6 +8,7 @@
 > Para acompañar esta práctica cuentas con dos guías visuales explicadas lámina por lámina:
 > 1. 🏠 **[Guía Visual Maestra (20 Estaciones): De PostgreSQL (Supabase) a los 11 Modelos de Machine Learning](./Materiales%20Didacticos/Infografia_Practicas_ML/Manual_Visual_De_PostgreSQL_a_Machine_Learning.md)** *(Recorrido visual por las 3 tablas, `SQL JOIN`, la lupa de Pandas, Dummies, `OLS`, `Ridge`, `Lasso`, `ElasticNet`, `KNN`, `Árbol`, `Random Forest`, `GBM`, `AdaBoost`, `SVR`, `Regresión Logística`, métricas y auditoría de scripts).*
 > 2. ☁️ **[Guía Visual de Taller (8 Estaciones): De Google Colab a PostgreSQL, Imputación, Dummies y Normalización](./Materiales%20Didacticos/despliegue_con_colab/Manual_Colab_Supabase_Imputacion_Dummies_y_Normalizacion.md)** *(Conexión segura desde Colab a Supabase con Secrets y Psycopg 3, árbol de decisión de nulos, las 4 estrategias de `SimpleImputer`, `OneHotEncoder` ante barrios nuevos, `StandardScaler` vs `MinMaxScaler` vs `RobustScaler`, y `ColumnTransformer` + `Pipeline` sin fuga de datos).*
+> 3. 🎓 **[Repaso de la Última Clase (Lunes 23 Nov): De Render/MongoDB Atlas a la Mega-Abstracción de Google Colab, Supabase y `ml_pipeline.py`](./Materiales%20Didacticos/repaso_clase_lunes_23_Nov_2026/Repaso_Clase_Lunes_23_Nov_2026_Render_Colab_y_ML.md)** *(Storytelling de cierre del curso explicando todas las capas invisibles desde el navegador y Jupyter hasta el Hipervisor y los racks de Google Cloud conectados por TCP/IP con Supabase, más el recorrido completo del código para ejecutar en casa).*
 
 ---
 

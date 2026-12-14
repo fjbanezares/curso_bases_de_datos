@@ -27,3 +27,13 @@ En esta carpeta encontrarás las **dos colecciones de infografías ilustradas** 
   - Por qué *"lo que falta también informa"*: diferencia entre ausencia confirmada (`0 = No tiene garaje`) y dato desconocido (`add_indicator=True`).
   - Clarificación profunda de **Dummies** (`pd.get_dummies` para explorar vs `OneHotEncoder(handle_unknown='ignore')` para que no falle ante un barrio nuevo como `Retiro`) y **Normalización/Escalado** (`StandardScaler`, `MinMaxScaler`, `RobustScaler`, y por qué estandarizar no vuelve normal una distribución sesgada).
   - Construcción del **`ColumnTransformer` + `Pipeline` repetible** con Validación Cruzada sin fuga de información (*Data Leakage*).
+
+---
+
+## 🎓 3. Crónica de Cierre del Curso: Repaso de la Última Clase (`repaso_clase_lunes_23_Nov_2026/`)
+
+* 📖 **[Repaso de la Última Clase: De Render y MongoDB Atlas a la Mega-Abstracción de Google Colab, Supabase y Machine Learning (`Repaso_Clase_Lunes_23_Nov_2026_Render_Colab_y_ML.md`)](./repaso_clase_lunes_23_Nov_2026/Repaso_Clase_Lunes_23_Nov_2026_Render_Colab_y_ML.md)**
+* **Contenido:**
+  - **Storytelling 1 (`awcodeAtlas.js` en Render):** El viaje de los paquetes HTTP `GET` y `POST` hacia Express en el puerto dinámico de Render, el renderizado dinámico de vistas HTML con el motor de plantillas **EJS** y la persistencia instantánea en **MongoDB Atlas**.
+  - **Storytelling 2 (La Catedral Invisible tras una línea de Python):** Respuesta detallada a *«¿Cuántas tecnologías están trabajando para vosotros cuando ejecutáis una sola línea de Python?»*, bajando desde la pestaña de **Google Drive / Colab** por **Jupyter**, el **Kernel de IPython**, la **PVM (`CPython`)** + **PyPI**, **Linux**, la **VM en Google Cloud**, el **Hipervisor** y el **rack físico en un armario del centro de datos**, cruzando por **TCP/IP + TLS** hasta **PostgreSQL en Supabase**.
+  - **Recorrido guiado por `ml_pipeline.py` para ejecutar en casa:** Desde el `SQL JOIN` y la escultura de variables en Pandas hasta el torneo final de los **10 modelos de Regresión + Regresión Logística** que quedó listo para lanzar tras la sesión.
